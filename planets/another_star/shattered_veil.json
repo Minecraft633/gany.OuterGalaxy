@@ -9,16 +9,6 @@
 		"hasMapMarker" : true,
 		"hasAmbientLight" : true
 	},
-	"Spawn" : 
-	{
-		"playerSpawn": {
-			"position": {"x": 0, "y": 1490, "z": 0},
-			"startWithSuit": true
-		},
-		"shipSpawn": {
-			"position": {"x": 0, "y": 1490, "z": 0}
-		}
-	},
 	"Orbit" :
 	{
 		"semiMajorAxis" : 19300,
