@@ -41,5 +41,12 @@
 				"keepLoaded":false
 			}
         ]
+    },
+	"ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/shattered_veil.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/shattered_veil_outline.png",
+			"scale": 2
+        }
     }
 }

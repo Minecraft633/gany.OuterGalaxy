@@ -25,5 +25,12 @@
             "keepLoaded":true
             }
         ]
+    },
+	"ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/forming.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/forming_outline.png",
+			"scale": 0.2
+        }
     }
 }

@@ -5,7 +5,7 @@
         "travelAudio": "planets/assets/CampfireTune_All_Reverb.wav"
     },
     "canEnterViaWarpDrive" : true,
-	"startHere" : false,
+	"startHere" : true,
     "Vessel": {
         "coords": {
             "x": [4, 5, 0, 1, 2],

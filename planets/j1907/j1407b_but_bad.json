@@ -59,9 +59,9 @@
 	},
 	"ShipLog": {
         "mapMode": {
-            "revealedSprite": "planets/assets/ShipLogs/sprites/blue_behemoth.png",
-            "outlineSprite": "planets/assets/ShipLogs/sprites/blue_behemoth_outline.png",
-			"scale": 2
+            "revealedSprite": "planets/assets/ShipLogs/sprites/browndwarf.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/browndwarf.png",
+			"scale": 1
         }
     }
 }
