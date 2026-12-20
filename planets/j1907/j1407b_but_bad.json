@@ -1,0 +1,67 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "J1907b",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 24,
+		"groundSize": 100,
+		"surfaceSize" : 800,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 9450,
+		"inclination" : 5,
+		"primaryBody" : "J1907",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 74,
+		"trueAnomaly" : 102,
+		"siderealPeriod" : 105
+	},
+	"Atmosphere" :
+	{
+		"size" : 1900,
+		"clouds": {
+			"cloudsPrefab": "basic",
+			"texturePath" : "planets/assets/brown_dwarf.png",
+			"innerCloudRadius": 1750,
+			"outerCloudRadius": 1900
+		},
+		"atmosphereTint" : 
+		{
+			"r" : 169,
+			"g" : 38,
+			"b" : 17,
+			"a" : 255
+		},
+		"fogDensity": 0.1,
+		"fogSize": 500,
+		"hasAtmosphere" : true,
+		"fogTint" : 
+		{
+			"r" : 169,
+			"g" : 38,
+			"b" : 17,
+			"a" : 255
+		}
+	},
+	"Lava": {
+		"size": 1800
+	},
+	"Ring" : 
+	{
+		"innerRadius" : 2050,
+		"outerRadius" : 9450,
+		"texture" : "planets/assets/proto_disk.png",
+		"rotationSpeed" : -10
+	},
+	"ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/blue_behemoth.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/blue_behemoth_outline.png",
+			"scale": 2
+        }
+    }
+}

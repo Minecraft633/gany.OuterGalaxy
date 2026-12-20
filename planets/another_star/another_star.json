@@ -1,0 +1,44 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Another Star",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 50,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared"
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 170000,
+		"argumentOfPeriapsis" : 87,
+		"longitudeOfAscendingNode": 27,
+		"primaryBody" : "Core",
+		"showOrbitLine" : true,
+		"siderealPeriod" : 100,
+		"inclination": -33,
+		"isStatic" : false
+	},
+	"Star" :
+	{
+		"size" : 3650,
+		"lifespan": 25.999,
+		"supernovaSize" : 8000,
+		"stellarDeathType" : "planetaryNebula",
+		"stellarRemnantType": "whiteDwarf",
+		"starRampTexture": "planets/assets/new_home_ramp.png",
+		"tint": {
+			"r": 255,
+			"g": 240,
+			"b": 113,
+			"a": 255
+		},
+		"endTint": {
+			"r": 182,
+			"g": 12,
+			"b": 12,
+			"a": 255
+		}
+	}
+}

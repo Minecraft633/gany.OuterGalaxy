@@ -1,0 +1,64 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "The Map Station",
+	"starSystem": "gany.Galaxy",
+	"Base": {
+		"groundSize": 5,
+		"surfaceSize": 58,
+		"surfaceGravity": 5,
+		"hasMapMarker": true,
+		"ambientLight": 0.8
+	},
+	"Orbit": {
+		"primaryBody": "New Home",
+		"semiMajorAxis": 8300,
+		"inclination" : 90,
+        "isMoon": false
+	},
+	"HeightMap": {
+        "minHeight": 24,
+        "maxHeight": 29,
+        "heightMap": "planets/assets/map_height.png",
+        "textureMap": "planets/assets/map.png",
+		"tileBlendMap": "planets/assets/map_blend_RED.png",
+        "baseTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_HT_TimeLoopMetal_d.png",
+            "normalTile": "planets/assets/tile/Terrain_HT_TimeLoopMetal_n.png",
+            "smoothnessTile": "planets/assets/tile/Terrain_HT_TimeLoopMetal_Smooth.png",
+            "normalStrength": 2
+        },
+		"redTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_THM_Moon_d.png",
+            "normalTile": "planets/assets/tile/Terrain_THM_Moon_n.png",
+            "normalStrength": 2
+        }
+	},
+    "Props": {
+	    "details": [
+            {
+            "assetBundle": "planets/assetbundles/fargalaxy_structures",
+            "path":"Assets/galaxy_structures/cool_structure1.prefab",
+            "position": {"x": 0, "y": 0, "z": 0},
+            "keepLoaded":true
+            }
+        ],
+        "translatorText": [
+			{
+				"rename": "MapComputer",
+				"position": {"x": 0, "y": -30.24663, "z": -0},
+				"alignRadial": true,
+				"xmlFile": "planets/assets/Text/MapComputer.xml",
+				"type": "computer"
+			}
+		]
+    },
+	"ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/map.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/map_outline.png",
+			"scale": 0.2
+        }
+    }
+}

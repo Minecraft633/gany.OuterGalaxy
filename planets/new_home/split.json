@@ -1,0 +1,69 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Dominus",
+	"starSystem": "gany.Galaxy",
+	"Base": {
+		"groundSize": 60,
+		"surfaceSize": 100,
+		"surfaceGravity": 5,
+		"hasMapMarker": true,
+		"ambientLight": 0.8
+	},
+	"Orbit": {
+		"primaryBody": "New Home",
+		"semiMajorAxis": 4600,
+		"inclination" : 1,
+        "isMoon": false
+	},
+	"HeightMap": {
+        "minHeight": 75,
+        "maxHeight": 100,
+        "heightMap": "planets/assets/dominus_height.png",
+        "textureMap": "planets/assets/dominus.png",
+		"tileBlendMap": "planets/assets/dominus_blendmap.png",
+        "baseTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_TH_CraterRock_d.png",
+            "normalTile": "planets/assets/tile/Terrain_TH_CraterRock_n.png",
+            "normalStrength": 1
+        },
+        "redTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_VM_Obsidian_d.png",
+            "normalTile": "planets/assets/tile/Terrain_VM_Obsidian_n.png",
+            "normalStrength": 2
+        },
+		"blueTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_THM_Moon_d.png",
+            "normalTile": "planets/assets/tile/Terrain_THM_Moon_n.png",
+            "normalStrength": 1
+        },
+		"greenTile": {
+			"size": 4,
+			"textureTile": "planets/assets/tile/Terrain_TS_MoonRocks_d.png",
+			"normalTile": "planets/assets/tile/Terrain_TS_MoonRocks_n.png",
+			"normalStrength": 1
+		}
+	},
+	"Lava" : {
+        "size" : 80,
+		"curve": [
+            {
+                "time": 0,
+                "value": 1
+            },
+            {
+                "time": 15,
+                "value": 1.08
+            }
+        ]
+	},
+    "ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/dominus.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/dominus_outline.png",
+			"scale": 0.3
+        }
+    }	
+}

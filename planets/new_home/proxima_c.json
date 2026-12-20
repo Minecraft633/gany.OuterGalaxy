@@ -1,0 +1,84 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Blue Behemoth",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 24,
+		"groundSize": 300,
+		"surfaceSize" : 800,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 16300,
+		"inclination" : 3,
+		"primaryBody" : "New Home",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 74,
+		"axialTilt" : 27,
+		"trueAnomaly" : 142,
+		"siderealPeriod" : 8
+	},
+	"Atmosphere" :
+	{
+		"hasOxygen": true,
+		"size" : 1800,
+		"cloudTint" : 
+		{
+			"r" : 181,
+			"g" : 181,
+			"b" : 230,
+			"a" : 255
+		},
+		"cloud" : "planets/assets/Proxima C.png",
+		"fogTint" : 
+		{
+			"r" : 128,
+			"g" : 128,
+			"b" : 255,
+			"a" : 255
+		},
+		"fogDensity": 0.1,
+		"fogSize": 500,
+		"hasAtmosphere" : true,
+		"atmosphereTint" : 
+		{
+			"r" : 181,
+			"g" : 181,
+			"b" : 230,
+			"a" : 255
+		}
+	},
+	"Volumes": {
+		"audioVolumes": [
+			{ "audio": "OW Aquatic Exploration 050318 AP LOOP", "track": "environment", "position": {"x": 0, "y": 0, "z": 0}, "radius": 2000 }
+		]
+	},
+	"Water": {
+		"size": 960,
+		"tint": {
+			"r": 36,
+			"g": 63,
+			"b": 99,
+			"a": 255
+		}
+	},
+	"Sand": {
+		"size": 810
+	},
+	"Ring" : 
+	{
+		"innerRadius" : 2250,
+		"outerRadius" : 4450,
+		"texture" : "planets/assets/default_rings.png"
+	},
+	"ShipLog": {
+        "mapMode": {
+            "revealedSprite": "planets/assets/ShipLogs/sprites/blue_behemoth.png",
+            "outlineSprite": "planets/assets/ShipLogs/sprites/blue_behemoth_outline.png",
+			"scale": 2
+        }
+    }
+}

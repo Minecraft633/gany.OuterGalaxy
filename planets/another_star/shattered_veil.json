@@ -1,0 +1,55 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Shattered Veil",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 14,
+		"surfaceSize" : 550,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Spawn" : 
+	{
+		"playerSpawn": {
+			"position": {"x": 0, "y": 1490, "z": 0},
+			"startWithSuit": true
+		},
+		"shipSpawn": {
+			"position": {"x": 0, "y": 1490, "z": 0}
+		}
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 19300,
+		"inclination" : 47,
+		"primaryBody" : "Another Star",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 74,
+		"axialTilt" : 27,
+		"trueAnomaly" : 142,
+		"siderealPeriod" : 8
+	},
+	"Atmosphere" :
+	{
+		"useAtmosphereShader": false,
+		"size" : 1500
+	},
+	"Props": {
+	    "details": [
+            {
+            	"assetBundle": "planets/assetbundles/galaxy_planets",
+            	"path":"Assets/galaxy_planets/Shattered_Veil.prefab",
+            	"position": {"x": 0, "y": 0, "z": 0},
+            	"keepLoaded":true
+            },
+			{	
+				"assetBundle": "planets/assetbundles/fargalaxy_structures",
+				"path": "Assets/galaxy_structures/Vessel.prefab",
+				"position": {"x": 285.036, "y": 165.9171, "z": 151.9957},
+				"rotation": {"x": 53.65075, "y": 68.93136, "z": 12.62419},
+				"keepLoaded":false
+			}
+        ]
+    }
+}

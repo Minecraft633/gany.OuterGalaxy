@@ -1,0 +1,45 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "J1907",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 50,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared"
+	},
+	"Orbit" :
+	{	
+		"primaryBody" : "Core",
+		"semiMajorAxis" : 175000,
+		"argumentOfPeriapsis" : 74,
+		"inclination": 56,
+		"primaryBody" : "Core",
+		"showOrbitLine" : true,
+		"trueAnomaly" : 102,
+		"siderealPeriod" : 105,
+		"isStatic" : false
+	},
+	"Star" :
+	{
+		"size" : 1950,
+		"lifespan": 80,
+		"supernovaSize" : 6000,
+		"stellarDeathType" : "planetaryNebula",
+		"stellarRemnantType": "whiteDwarf",
+		"starRampTexture": "planets/assets/big_star_ramp.png",
+		"tint": {
+			"r": 182,
+			"g": 32,
+			"b": 0,
+			"a": 255
+		},
+		"endTint": {
+			"r": 136,
+			"g": 0,
+			"b": 0,
+			"a": 255
+		}
+	}
+}

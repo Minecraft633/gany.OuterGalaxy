@@ -1,0 +1,37 @@
+ManifestFileVersion: 0
+CRC: 2895717759
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 17c04fe138ed47ed29b6f345fe078333
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: fd8f248e679e51b7b61cbbb248041555
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/PrefabModels/Sphere.prefab
+Dependencies: []

@@ -1,0 +1,32 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Example Planet",
+	"starSystem": "SolarSystem",
+	"Base": {
+		"groundSize": 250,
+		"surfaceSize": 2500,
+		"surfaceGravity": 12,
+		"hasMapMarker": true,
+		"ambientLight": 0.8
+	},
+	"Orbit": {
+		"primaryBody": "Sun",
+		"semiMajorAxis": 45000,
+		"inclination" : 89
+	},
+	"HeightMap": {
+        "minHeight": 2350,
+        "maxHeight": 2650,
+        "heightMap": "planets/assets/SilverionHeight.png",
+        "textureMap": "planets/assets/SilverionColor.png"
+	},
+	"Water" : {
+		"size" : 2430,
+		"tint": {
+            "r": 2,
+           	"g": 18,
+            "b": 38,
+            "a": 255
+        }
+	}	
+}

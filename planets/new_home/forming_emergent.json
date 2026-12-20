@@ -1,0 +1,29 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Forming Emergent",
+	"starSystem": "gany.Galaxy",
+	"Base": {
+		"groundSize": 0,
+		"surfaceSize": 24,
+		"surfaceGravity": 4,
+		"hasMapMarker": true,
+		"ambientLight": 0.8
+	},
+	"Orbit": {
+		"primaryBody": "Blue Behemoth",
+		"semiMajorAxis": 2500,
+		"inclination" : -27,
+        "isMoon": true
+	},
+    "Props": {
+	    "details": [
+            {
+            "assetBundle": "planets/assetbundles/fargalaxy_smallbodies",
+            "path":"Assets/galaxy_smallbodies/FormingEmergent_Surface.prefab",
+            "position": {"x": 0, "y": 0, "z": 0},
+			"scale": 20,
+            "keepLoaded":true
+            }
+        ]
+    }
+}

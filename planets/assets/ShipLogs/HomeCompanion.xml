@@ -1,0 +1,43 @@
+<AstroObjectEntry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/shiplog_schema.xsd">
+    <ID>HOME_COMPANION</ID>
+
+    <Entry>
+        <ID>HC_ENTRY</ID>
+        <Name>Home Companion</Name>
+        <Curiosity>HC_ENTRY</Curiosity>
+        <IsCuriosity/>
+
+        <ExploreFact>
+            <ID>HC_ENTRY</ID> 
+            <Text>I found myself in orbit around a moon of a planet.</Text> 
+        </ExploreFact>        
+
+        <ExploreFact>
+            <ID>ERNESTO</ID>
+            <Text>I met a talking anglerfish named Ernesto!</Text>
+        </ExploreFact>
+    </Entry>
+    <Entry>
+        <ID>HC_NOMAI_ENTRY</ID>
+        <Name>Nomai on Home Companion</Name>
+        <Curiosity>NOMAI_RUMOR</Curiosity>
+        <IsCuriosity/>
+
+        <RumorFact>
+            <ID>NOMAI_RUMOR</ID>
+            <SourceID>HC_ENTRY</SourceID> 
+            <RumorName>Nomai on Home Companion</RumorName>
+            <Text>Apparently a Nomai is on Home Companion.</Text>
+        </RumorFact>
+
+        <ExploreFact>
+            <ID>NOMAI_FOUND</ID> 
+            <Text>I found an alive Nomai on Home Companion.</Text> 
+        </ExploreFact>
+
+        <ExploreFact>
+            <ID>NOMAI_TALK</ID> 
+            <Text>I talked to the alive Nomai.</Text> 
+        </ExploreFact>
+    </Entry>
+</AstroObjectEntry>
