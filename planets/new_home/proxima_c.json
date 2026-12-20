@@ -32,7 +32,9 @@
 			"b" : 230,
 			"a" : 255
 		},
-		"cloud" : "planets/assets/Proxima C.png",
+		"cloud" : "planets/assets/Ringworld.png",
+		"cloudCap" : "planets/assets/Ringworld_cap.png",
+		"cloudRamp" : "planets/assets/Ringworld_ramp.png",
 		"fogTint" : 
 		{
 			"r" : 128,
