@@ -1,0 +1,52 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Belinda",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 20,
+		"surfaceSize" : 300,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 21000,
+		"inclination" : 1,
+		"primaryBody" : "Solaris",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 131,
+		"axialTilt" : 28,
+		"trueAnomaly" : 256,
+		"siderealPeriod" : 30
+	},
+	"Atmosphere" :
+	{
+		"size" : 300,
+		"cloudTint" : 
+		{
+			"r" : 181,
+			"g" : 181,
+			"b" : 230,
+			"a" : 255
+		},
+		"cloud" : "planets/assets/astraplanetshine/neptune.png",
+		"fogTint" : 
+		{
+			"r" : 128,
+			"g" : 128,
+			"b" : 255,
+			"a" : 255
+		},
+		"fogDensity": 0.9,
+		"fogSize": 300,
+		"hasAtmosphere" : true,
+		"atmosphereTint" : 
+		{
+			"r" : 10,
+			"g" : 90,
+			"b" : 220,
+			"a" : 255
+		}
+	}
+}

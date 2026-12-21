@@ -1,0 +1,28 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Hebra",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 10,
+		"surfaceSize" : 80,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 1200,
+		"primaryBody" : "Adora",
+		"isMoon" : true,
+		"trueAnomaly" : 298,
+		"isTidallyLocked" : true,
+		"alignmentAxis": {"x": -1, "y": 0, "z": 0}
+	},
+	"HeightMap" :
+	{
+		"heightMap" : "planets/assets/astraplanetshine/ganylike_h.png",	
+		"textureMap" : "planets/assets/astraplanetshine/ganylike.png",		
+		"minHeight" : 75,
+		"maxHeight" : 85
+	}
+}

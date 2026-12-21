@@ -1,0 +1,65 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Solaris",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 100,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared"
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 80000,
+		"argumentOfPeriapsis" : 59,
+		"longitudeOfAscendingNode": 65,
+		"primaryBody" : "The Nexus",
+		"showOrbitLine" : true,
+		"siderealPeriod" : 100,
+		"inclination": -38,
+		"isStatic" : false
+	},
+	"Atmosphere" :
+	{
+		"size" : 2200,
+		"fogTint" : 
+		{
+			"r" : 245,
+			"g" : 197,
+			"b" : 126,
+			"a" : 255
+		},
+		"fogDensity": 0.4,
+		"fogSize": 2200
+	},
+	"Star" :
+	{
+		"size" : 2000,
+		"lifespan": 25.999,
+		"supernovaSize" : 8000,
+		"stellarDeathType" : "planetaryNebula",
+		"stellarRemnantType": "whiteDwarf",
+		"starRampTexture": "planets/assets/new_home_ramp.png",
+		"tint" : 
+		{
+			"r" : 245,
+			"g" : 197,
+			"b" : 126,
+			"a" : 255
+		},
+		"solarFlareTint" : 
+		{
+			"r" : 26,
+			"g" : 102,
+			"b" : 255,
+			"a" : 255
+		},
+		"solarLuminosity" : 0.8
+	},
+	"AsteroidBelt" : 
+	{
+		"innerRadius" : 9200,
+		"outerRadius" : 9400
+	}
+}

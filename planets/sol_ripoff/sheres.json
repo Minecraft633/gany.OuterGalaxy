@@ -1,0 +1,28 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Sheres",
+	"starSystem" : "gany.Galaxy",
+	"Base" :
+	{
+		"surfaceGravity" : 6,
+		"surfaceSize" : 60,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+		"semiMajorAxis" : 9500,
+		"inclination" : 3,
+		"trueAnomaly" : 180,
+		"longitudeOfAscendingNode": 80,
+		"primaryBody" : "Solaris",
+		"isMoon" : true
+	},
+	"HeightMap" :
+	{
+		"heightMap" : "planets/assets/cratered_height.png",	
+		"textureMap" : "planets/assets/cratered_color.png",	
+		"minHeight" : 60,
+		"maxHeight" : 65
+	}
+}
