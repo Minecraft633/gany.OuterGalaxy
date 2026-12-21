@@ -4,7 +4,7 @@
 	"starSystem" : "gany.Galaxy",
 	"Base" :
 	{
-		"surfaceGravity" : 9200,
+		"surfaceGravity" : 2100,
 		"surfaceSize" : 2100,
 		"hasMapMarker" : true,
 		"gravityFallOff" : "inverseSquared",
