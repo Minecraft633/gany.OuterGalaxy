@@ -265,7 +265,33 @@
 				"position": {"x": 263.5156, "y": 66.07095, "z": -89.47415},
                 "cloaked": false
             }
-        ]
+        ],
+		"slideShows": [
+			{
+				"type": "standingVisionTorch",
+				"position": {"x": 1.561278, "y": 286.6236, "z": 6.755458},
+				"rotation": {"x": 357.6396, "y": 90.29218, "z": 359.2198},
+				"slides": [
+					{
+						"imagePath": "planets/assets/tile/Terrain_TS_SandWhite_d.png",
+						"playTimeDuration": 10,
+						"backdropAudio": "SecretPortrait"
+					},
+					{
+						"imagePath": "planets/assets/tile/Terrain_TH_CraterRock_d.png",
+						"playTimeDuration": 10
+					},
+					{
+						"imagePath": "planets/assets/tile/Terrain_TH_GrassV2_diffuse.png",
+						"playTimeDuration": 10
+					},
+					{
+						"imagePath": "planets/assets/silver_blendmap.png",
+						"playTimeDuration": 10
+					}
+				]
+			}
+		]
 	},
 	"Volumes":{
 		"revealVolumes": [

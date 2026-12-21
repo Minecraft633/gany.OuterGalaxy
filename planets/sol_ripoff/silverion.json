@@ -71,5 +71,34 @@
             "normalTile": "planets/assets/tile/Terrain_TH_CraterRock_n.png",
             "normalStrength": 1
         }
+	},
+	"Props": {
+		"slideShows": [
+			{
+				"type": "standingVisionTorch",
+				"position": {"x": 218.4703, "y": 120.6585, "z": 168.6571},
+				"rotation": {"x": 62.85527, "y": 85.99685, "z": 25.70418},
+				"slides": [
+					{
+						"imagePath": "planets/assets/tile/Terrain_TS_SandWhite_d.png",
+						"playTimeDuration": 5,
+						"backdropAudio": "planets/assets/audio/OW New Texture 082921 AP loop.wav"
+					},
+					{
+						"imagePath": "planets/assets/tile/Terrain_TH_CraterRock_d.png",
+						"playTimeDuration": 10,
+						"beatAudio": "planets/assets/audio/OW New Stinger 082921 AP.wav"
+					},
+					{
+						"imagePath": "planets/assets/tile/Terrain_TH_GrassV2_diffuse.png",
+						"playTimeDuration": 10
+					},
+					{
+						"imagePath": "planets/assets/silver_blendmap.png",
+						"playTimeDuration": 18
+					}
+				]
+			}
+		]
 	}
 }
