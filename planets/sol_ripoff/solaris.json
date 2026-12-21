@@ -13,11 +13,12 @@
 	{
 		"semiMajorAxis" : 80000,
 		"argumentOfPeriapsis" : 59,
-		"longitudeOfAscendingNode": 65,
+		"longitudeOfAscendingNode": 155,
 		"primaryBody" : "The Nexus",
 		"showOrbitLine" : true,
+		"trueAnomaly": 260,
 		"siderealPeriod" : 100,
-		"inclination": -38,
+		"inclination": 88,
 		"isStatic" : false
 	},
 	"Atmosphere" :
