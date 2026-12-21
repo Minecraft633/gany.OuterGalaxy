@@ -1,6 +1,6 @@
 {
 	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
-	"name" : "Another Star",
+	"name" : "Searing Sea",
 	"starSystem" : "gany.Galaxy",
 	"Base" :
 	{
@@ -11,10 +11,10 @@
 	},
 	"Orbit" :
 	{
-		"semiMajorAxis" : 170000,
+		"semiMajorAxis" : 85000,
 		"argumentOfPeriapsis" : 87,
 		"longitudeOfAscendingNode": 27,
-		"primaryBody" : "Core",
+		"primaryBody" : "The Nexus",
 		"showOrbitLine" : true,
 		"siderealPeriod" : 100,
 		"inclination": -33,
@@ -27,7 +27,7 @@
 		"supernovaSize" : 8000,
 		"stellarDeathType" : "planetaryNebula",
 		"stellarRemnantType": "whiteDwarf",
-		"starRampTexture": "planets/assets/new_home_ramp.png",
+		"starRampTexture": "planets/assets/another_star_ramp p.png",
 		"tint": {
 			"r": 255,
 			"g": 240,

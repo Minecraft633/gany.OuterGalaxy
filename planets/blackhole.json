@@ -1,6 +1,6 @@
 {
 	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
-	"name" : "Core",
+	"name" : "The Nexus",
 	"starSystem" : "gany.Galaxy",
 	"Base" :
 	{
@@ -12,22 +12,28 @@
 	},
 	"Ring" : 
 	{
-		"innerRadius" : 1,
+		"innerRadius" : 2000,
 		"outerRadius" : 50000,
 		"inclination" : 0,
 		"rotationSpeed" : -24,
 		"texture" : "planets/assets/accretion_disk.png"
 	},
-	"HeightMap" :
+	"singularity" : 
 	{
-		"heightMap" : "planets/assets/blank_height.png",	
-		"textureMap" : "planets/assets/black_hole.png",	
-		"minHeight" : 3500,
-		"maxHeight" : 3500
+		"size" : 5500,
+		"targetStarSystem" : "SolarSystem",
+		"type" : "BlackHole"
 	},
-	"Singularity": {
-		"size": 4500,
-		"type": "BlackHole"
+	"Star" : 
+	{
+		"size": 2000,
+		"tint" :
+		{
+			"r" : 255,
+			"g" : 255,
+			"b" : 255,
+			"a" : 255
+		}
 	},
 	"ShipLog": {
         "mapMode": {

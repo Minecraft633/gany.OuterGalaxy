@@ -11,9 +11,9 @@
 	},
 	"Orbit" :
 	{
-		"semiMajorAxis" : 150000,
+		"semiMajorAxis" : 75000,
 		"argumentOfPeriapsis" : 80,
-		"primaryBody" : "Core",
+		"primaryBody" : "The Nexus",
 		"showOrbitLine" : true,
 		"siderealPeriod" : 100,
 		"inclination": -56,
