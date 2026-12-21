@@ -10,7 +10,7 @@
 		"hasAmbientLight" : true
 	},
 	"Water" : {
-		"size" : 295,
+		"size" : 288,
 		"tint": {
             "r": 6,
            	"g": 37,
