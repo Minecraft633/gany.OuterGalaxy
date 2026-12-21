@@ -5,14 +5,14 @@
 	"Base" :
 	{
 		"surfaceGravity" : 50,
-		"surfaceSize" : 30000,
+		"surfaceSize" : 3000,
 		"hasMapMarker" : true,
 		"gravityFallOff" : "inverseSquared"
 	},
 	"Orbit" :
 	{	
 		"primaryBody" : "The Nexus",
-		"semiMajorAxis" : 125000,
+		"semiMajorAxis" : 250000,
 		"argumentOfPeriapsis" : 89,
 		"inclination": 89,
 		"showOrbitLine" : true,
@@ -22,8 +22,8 @@
 	"Star" :
 	{
 		"size" : 20000,
-		"lifespan": 20,
-		"supernovaSize" : 18000,
+		"lifespan": 16,
+		"supernovaSize" : 28000,
 		"stellarDeathType" : "supernova",
 		"stellarRemnantType": "blackHole",
 		"starRampTexture": "planets/assets/big_star_ramp.png",
