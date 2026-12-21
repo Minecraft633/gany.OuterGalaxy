@@ -54,7 +54,7 @@
 	{
 		"heightMap" : "planets/assets/astraplanetshine/marslike_h.png",	
 		"textureMap" : "planets/assets/astraplanetshine/marslike.png",	
-		"minHeight" : 135,
-		"maxHeight" : 155
+		"minHeight" : 132,
+		"maxHeight" : 153
 	}
 }

@@ -22,7 +22,7 @@
 	{
 		"heightMap" : "planets/assets/cratered_height.png",	
 		"textureMap" : "planets/assets/cratered_color.png",	
-		"minHeight" : 60,
+		"minHeight" : 55,
 		"maxHeight" : 65
 	}
 }
