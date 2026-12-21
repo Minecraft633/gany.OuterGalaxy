@@ -19,7 +19,7 @@
 	},
 	"HeightMap" :
 	{
-		"heightMap" : "planets/assets/charonlike_height.png",	
+		"heightMap" : "planets/assets/charonlike_height.jpg",	
 		"textureMap" : "planets/assets/charonlike_surface.png",	
 		"minHeight" : 70,
 		"maxHeight" : 80
